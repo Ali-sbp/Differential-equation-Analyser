@@ -1,0 +1,4 @@
+# Requirements for Taylor Method Application
+numpy>=1.21.0
+sympy>=1.9.0
+PyQt6>=6.0.0
